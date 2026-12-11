@@ -1,2 +1,2 @@
-# bus-ticketing-console
-C++ driven console based Bus Ticket Reservation System
+# Bus Ticket Reservation System
+C++ Driven Console based Bus Ticket Reservation System
